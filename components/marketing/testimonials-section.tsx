@@ -5,7 +5,7 @@ const testimonials = [
     name: 'Marcus T.',
     role: 'SaaS Founder',
     company: 'Flowify',
-    quote: 'I replaced Webflow, Mailchimp, Gumroad, and Stripe Dashboard with UNXAI. Launched in 18 hours and had paying customers by day three.',
+    quote: 'I replaced Webflow, Mailchimp, Gumroad, and Stripe Dashboard with Solo Founder Launchpad. Launched in 18 hours and had paying customers by day three.',
     mrr: '$4,200 MRR in 6 weeks',
   },
   {
@@ -19,7 +19,7 @@ const testimonials = [
     name: 'Jordan K.',
     role: 'Consultant',
     company: 'GrowthOps',
-    quote: "I've used everything from Clickfunnels to Notion. Nothing compares to the speed and cohesion of UNXAI. It thinks like a founder.",
+    quote: "I've used everything from Clickfunnels to Notion. Nothing compares to the speed and cohesion of Solo Founder Launchpad. It thinks like a founder.",
     mrr: '3x conversion rate',
   },
   {
@@ -33,7 +33,7 @@ const testimonials = [
     name: 'Eli R.',
     role: 'Bootstrapped Founder',
     company: 'Stackd',
-    quote: "I quit my job on a Friday, launched on UNXAI that weekend. Hit $1K MRR within 30 days. The platform just gets out of your way.",
+    quote: "I quit my job on a Friday, launched on Solo Founder Launchpad that weekend. Hit $1K MRR within 30 days. The platform just gets out of your way.",
     mrr: '$1K MRR in 30 days',
   },
   {

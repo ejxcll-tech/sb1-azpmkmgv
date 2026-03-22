@@ -15,7 +15,7 @@ const plans = [
       'Stripe checkout',
       'Basic email sequences (3 steps)',
       'Asset hosting (1GB)',
-      'UNXAI subdomain',
+      'Solo Founder Launchpad subdomain',
     ],
     cta: 'Get Started Free',
     href: '/register',
