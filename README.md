@@ -1,6 +1,6 @@
 # Solo Founder Launchpad
 
-**Product URL:** https://solofounder.live
+**Product URL:** https://solofounder.work
 **Parent Company:** Empowered Solutions Ltd Co — https://unaxi.net
 **Current Version:** 0.1.0
 **Stack:** Next.js 14 · TypeScript · Supabase · Tailwind CSS · Stripe · Resend
@@ -208,6 +208,6 @@ RESEND_API_KEY=
 
 **Empowered Solutions Ltd Co**
 Web: https://unaxi.net
-Product: https://solofounder.live
+Product: https://solofounder.work
 
 &copy; 2026 Empowered Solutions Ltd Co. All rights reserved.

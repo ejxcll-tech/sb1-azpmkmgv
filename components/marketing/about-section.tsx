@@ -41,7 +41,7 @@ export function AboutSection() {
             </p>
             <div className="flex items-center gap-4">
               <div className="h-px flex-1 bg-gradient-to-r from-[#00d4ff]/20 to-transparent" />
-              <span className="text-xs text-white/25 font-medium tracking-wider uppercase">Empowered Solutions Ltd Co · solofounder.live</span>
+              <span className="text-xs text-white/25 font-medium tracking-wider uppercase">Empowered Solutions Ltd Co · solofounder.work</span>
               <div className="h-px flex-1 bg-gradient-to-l from-[#00d4ff]/20 to-transparent" />
             </div>
           </div>
