@@ -55,7 +55,7 @@ export function MarketingFooter() {
             </p>
             <div className="text-xs text-white/20 space-y-1">
               <p>Empowered Solutions Ltd Co</p>
-              <a href="https://solofounder.live" className="text-[#00d4ff]/40 hover:text-[#00d4ff]/70 transition-colors">solofounder.live</a>
+              <a href="https://www.solofounder.work" className="text-[#00d4ff]/40 hover:text-[#00d4ff]/70 transition-colors">solofounder.work</a>
             </div>
           </div>
 
@@ -84,7 +84,7 @@ export function MarketingFooter() {
             &copy; {new Date().getFullYear()} Empowered Solutions Ltd Co. All rights reserved.
           </p>
           <div className="flex items-center gap-4 text-xs text-white/20">
-            <span>solofounder.live</span>
+            <span>solofounder.work</span>
             <span className="w-px h-3 bg-white/10" />
             <span>Powered by AI</span>
           </div>

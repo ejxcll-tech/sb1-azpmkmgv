@@ -2,7 +2,7 @@
 
 **Product:** Solo Founder Launchpad
 **Operated by:** Empowered Solutions Ltd Co
-**Website:** https://solofounder.live
+**Website:** https://solofounder.work
 **Company Website:** https://unaxi.net
 **Effective Date:** 18 March 2026
 **Last Updated:** 18 March 2026
@@ -11,7 +11,7 @@
 
 ## 1. Introduction
 
-Empowered Solutions Ltd Co ("we", "us", "our") operates Solo Founder Launchpad, accessible at https://solofounder.live (the "Platform"). This Privacy Policy explains how we collect, use, store, share, and protect personal data when you use our Platform.
+Empowered Solutions Ltd Co ("we", "us", "our") operates Solo Founder Launchpad, accessible at https://solofounder.work (the "Platform"). This Privacy Policy explains how we collect, use, store, share, and protect personal data when you use our Platform.
 
 By registering for or using Solo Founder Launchpad, you agree to the practices described in this policy. If you do not agree, please do not use the Platform.
 
@@ -228,5 +228,5 @@ For complaints that are not resolved to your satisfaction, you have the right to
 
 ---
 
-*This Privacy Policy applies to Solo Founder Launchpad (https://solofounder.live), a product of Empowered Solutions Ltd Co.*
+*This Privacy Policy applies to Solo Founder Launchpad (https://solofounder.work), a product of Empowered Solutions Ltd Co.*
 *Effective: 18 March 2026*

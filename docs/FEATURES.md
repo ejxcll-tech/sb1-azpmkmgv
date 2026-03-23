@@ -1,7 +1,7 @@
 # Solo Founder Launchpad — Feature Reference
 
 **Product:** Solo Founder Launchpad
-**URL:** https://solofounder.live
+**URL:** https://solofounder.work
 **Built by:** Empowered Solutions Ltd Co
 
 ---
@@ -322,4 +322,4 @@ The public-facing page built by the founder in the Landing Page Builder. This pa
 ---
 
 *Solo Founder Launchpad is a product of Empowered Solutions Ltd Co*
-*https://solofounder.live · https://unaxi.net*
+*https://solofounder.work · https://unaxi.net*

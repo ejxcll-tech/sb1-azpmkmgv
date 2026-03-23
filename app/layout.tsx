@@ -9,11 +9,11 @@ const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space
 export const metadata: Metadata = {
   title: 'Solo Founder Launchpad — Idea to Revenue, One Platform | Empowered Solutions',
   description: 'The complete hub for solo founders. Manage your project from idea to production, then drive marketing and sales — landing pages, email automation, payments, and CRM in one place.',
-  keywords: ['solo founder', 'launch pad', 'founder hub', 'project management', 'landing page builder', 'email automation', 'stripe checkout', 'solofounder.live'],
+  keywords: ['solo founder', 'launch pad', 'founder hub', 'project management', 'landing page builder', 'email automation', 'stripe checkout', 'solofounder.work'],
   openGraph: {
     title: 'Solo Founder Launchpad — Idea to Revenue, One Platform',
     description: 'Manage your project, launch your product, and drive sales — all from one place.',
-    url: 'https://solofounder.live',
+    url: 'https://www.solofounder.work',
     siteName: 'Solo Founder Launchpad by Empowered Solutions',
     type: 'website',
   },

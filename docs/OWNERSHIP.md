@@ -1,7 +1,7 @@
 # Code Ownership & Verification Declaration
 
 **Product:** Solo Founder Launchpad
-**Product URL:** https://solofounder.live
+**Product URL:** https://solofounder.work
 **Owner:** Empowered Solutions Ltd Co
 **Parent Company Site:** https://unaxi.net
 **Document Date:** 2026-03-18
@@ -27,7 +27,7 @@ This declaration is intended for use in:
 INTELLECTUAL PROPERTY OWNERSHIP STATEMENT
 
 Product Name:       Solo Founder Launchpad
-Product URL:        https://solofounder.live
+Product URL:        https://solofounder.work
 Owner:              Empowered Solutions Ltd Co
 Parent Company URL: https://unaxi.net
 Document Date:      2026-03-18
@@ -60,7 +60,7 @@ was authored by or on behalf of Empowered Solutions Ltd Co.
 
 Authorised Representative: Empowered Solutions Ltd Co
 Website: https://unaxi.net
-Product: https://solofounder.live
+Product: https://solofounder.work
 ```
 
 ---
@@ -196,7 +196,7 @@ usage_events              — Granular usage event tracking
 The following methods can be used by any third party to verify ownership:
 
 ### DNS / Domain Verification
-The canonical domain `solofounder.live` is registered to and controlled by Empowered Solutions Ltd Co. DNS records can be verified via standard WHOIS lookup.
+The canonical domain `solofounder.work` is registered to and controlled by Empowered Solutions Ltd Co. DNS records can be verified via standard WHOIS lookup.
 
 ### Supabase Project Ownership
 The Supabase project backing this application is owned by the Empowered Solutions Ltd Co account. Project ownership can be verified by logging into the Supabase dashboard with the registered organisation credentials.
@@ -233,4 +233,4 @@ For licencing enquiries: contact via https://unaxi.net
 ---
 
 *This document was generated on 2026-03-18 for Solo Founder Launchpad v0.1.0*
-*Empowered Solutions Ltd Co — https://unaxi.net — https://solofounder.live*
+*Empowered Solutions Ltd Co — https://unaxi.net — https://solofounder.work*
